@@ -1,0 +1,4 @@
+name: Stand With Palestine
+type: module
+description: 'Adds Stand With Palestine widget JavaScript to every page.'
+core_version_requirement: ">=8"

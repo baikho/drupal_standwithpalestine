@@ -1,0 +1,3 @@
+stand_with_palestine_widget:
+  js:
+    https://webkeyz.github.io/stand-with-palestine/dist/stand-with-palestine-widget.js: { type: external, minified: true } 

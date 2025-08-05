@@ -1,0 +1,32 @@
+<?php
+
+/**
+ * @file
+ * Contains standwithpalestine.module.
+ */
+
+use Drupal\Core\Routing\RouteMatchInterface;
+
+/**
+ * Implements hook_help().
+ */
+function standwithpalestine_help($route_name, RouteMatchInterface $route_match) {
+  switch ($route_name) {
+    // Main module help for the standwithpalestine module.
+    case 'help.page.standwithpalestine':
+      $output = '';
+      $output .= '<h3>' . t('About') . '</h3>';
+      $output .= '<p>' . t('Adds Stand With Palestine widget JavaScript to every page.') . '</p>';
+      return $output;
+
+    default:
+  }
+}
+
+/**
+ * Implements hook_page_attachments().
+ */
+function standwithpalestine_page_attachments(array &$attachments) {
+  // Attach the Stand With Palestine widget library to every page.
+  $attachments['#attached']['library'][] = 'standwithpalestine/stand_with_palestine_widget';
+} 
